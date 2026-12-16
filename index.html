@@ -190,9 +190,9 @@ const feats = [
 document.getElementById('feats').innerHTML = feats.map(f => `<div class="feat">${f[0]}<h3>${f[1]}</h3><p>${f[2]}</p></div>`).join('');
 
 const steps = [
-  ['Install Python and Ollama', 'Get Python 3 from python.org and Ollama from ollama.com.'],
-  ['Unzip fonira-pc.zip', 'Open a terminal in the folder and set it up:', 'python -m venv venv\n.\\venv\\Scripts\\pip install -r requirements.txt\nollama pull qwen2.5:3b\nollama pull qwen2.5-coder:3b'],
-  ['Start Fonira', 'Run this from the same folder:', '.\\venv\\Scripts\\python main.py']
+  ['Install Python and Ollama', 'Get Python 3 from python.org and Ollama from ollama.com. In the Python installer, tick "Add Python to PATH".'],
+  ['Unzip fonira-pc.zip', 'Put the folder somewhere you will keep it, then double-click <b>Setup Fonira.bat</b>. It gets everything Fonira needs.'],
+  ['Open Fonira', 'Press the Windows key, type Fonira and press Enter.']
 ];
 document.getElementById('steps').innerHTML = steps.map((s, i) => `<div class="step"><div class="num">${i + 1}</div><div><h3>${s[0]}</h3><p>${s[1]}</p>${s[2] ? `<pre>${s[2]}</pre>` : ''}</div></div>`).join('');
 
