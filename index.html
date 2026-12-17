@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fonira, the AI you can talk to</title>
-<meta name="description" content="Fonira is a voice and chat AI for Windows. It answers out loud, opens your apps and writes Python code.">
+<meta name="description" content="Fonira is a voice and chat AI for Windows and phones. It answers out loud, opens your apps and writes Python code.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -131,18 +131,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="top"><span class="talk">Talk</span><span>Type</span></div>
     <div class="msgs">
       <svg class="robot" viewBox="0 0 120 100" aria-hidden="true"><line x1="60" y1="4" x2="60" y2="18" stroke="#c9d1e6" stroke-width="4"/><circle cx="60" cy="6" r="6" fill="#5ae1ff"/><rect x="14" y="18" width="92" height="76" rx="34" fill="#e6ebf5"/><rect x="26" y="30" width="68" height="50" rx="22" fill="#141a33"/><rect x="38" y="46" width="14" height="5" rx="2.5" fill="#5ae1ff"/><rect x="68" y="46" width="14" height="5" rx="2.5" fill="#5ae1ff"/><rect x="52" y="60" width="16" height="4" rx="2" fill="#5ae1ff"/></svg>
-      <div class="b u">Make me a snake game</div>
-      <div class="b a">Here's a full snake game. Tap Run to play it!</div>
+      <div class="b u">How fast is a cheetah?</div>
+      <div class="b a">Up to 70 miles per hour! Want to see pictures?</div>
     </div>
     <div class="inp">Message Fonira… <i>➤</i></div>
   </div>
   <div>
     <h2>Fonira on your phone</h2>
-    <p class="muted" style="margin-top:14px;max-width:32em">The phone app is being built. Your chats sit in the side list, the Talk and Type buttons at the top switch between speaking and typing, and the message bar is at the bottom.</p>
+    <p class="muted" style="margin-top:14px;max-width:32em">Open it in your phone's browser and add it to your home screen. The AI downloads once (207 to 880 MB, so use Wi-Fi) and then runs on the phone itself, for free. It needs Android 12 with Chrome, or an iPhone with iOS 26. It works best in English.</p>
     <div class="cta" style="margin-top:24px">
-      <button class="ghost" id="phonebtn" type="button">Phone version: coming soon</button>
+      <a class="btn primary" id="phonebtn" href="app/">Open Fonira for phones</a>
     </div>
-    <p class="note" id="phonemsg"></p>
+    <p class="note">On a computer? Type fonira.gr/app on your phone.</p>
   </div>
 </div></section>
 
@@ -203,9 +203,6 @@ document.getElementById('req').innerHTML = req.map(r => `<div><span>${r[0]}</spa
 const PRO_LINK = '';
 
 
-document.getElementById('phonebtn').addEventListener('click', () => {
-  document.getElementById('phonemsg').textContent = 'The phone app is not out yet. Download the PC version for now.';
-});
 // Pro sales are off for now. To turn them on: remove `disabled` from the #pro button and restore its checkout handler.
 }
 </script>
